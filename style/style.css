@@ -1,0 +1,93 @@
+body{
+    font-family: "Heebo", sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+
+     color: black;
+     margin: 0;
+}
+
+*{
+    box-sizing: border-box;
+}
+*::after, *::before{
+    box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6{
+    margin: 0;
+    padding: 0;
+}
+
+.intro{
+    width: 100%;
+    height: 100vh;
+    background: url("https://zefirka.club/wallpapers/uploads/posts/2023-03/1678112601_zefirka-club-p-fon-dlya-saita-vk-1.png") center, no-repeat;
+    background-size: cover;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+header{
+    padding-top: 30px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.header__logo{
+    font-size: 30px;
+    font-weight: 700;
+    color: white ;
+}
+
+.header__inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar{
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.nav__link:after{
+    display: none;
+    content: "";
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1;
+
+}
+
+.nav__link{
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s linear;
+}
+
+.nav__link:hover{
+    color: #ff6b08;
+
+}
+
+.nav__link:hover:after{
+    display: block;
+}
